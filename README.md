@@ -93,14 +93,14 @@ I am a cybersecurity enthusiast focused on understanding, identifying, and mitig
 
 ## `$ learning_and_training`
 
-- Cybersecurity & IT Infrastructure — Creative IT Institute
+- Diploma in IT Infrastructure and Cybersecurity — Creative IT Institute
 - CCNA — Course Completed
+- NSDA Penetration Testing for Freelancing Level 4
 - MTCNA — Course Completed
 - Ethical Hacking — Course Completed
 - Cisco Networking Academy — Ethical Hacker
 - Cisco Networking Academy — Introduction to Cybersecurity
-- OPSWAT — ICIP
-- NSDA Penetration Testing for Freelancing Level 4 — In Progress
+- OPSWAT — Introduction to Critical Infrastucture Protection 
 
 ## `$ github_analytics`
 
